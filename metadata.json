@@ -1,0 +1,6 @@
+{
+  "name": "Vizinho em Paz",
+  "description": "Material digital com um plano de 21 dias para treinar o cão que late e chora quando fica sozinho no apartamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
